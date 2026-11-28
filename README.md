@@ -197,6 +197,15 @@ To become a Software Engineer who designs and develops scalable, reliable, and i
   <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
 </p>
 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=mayurapabasara&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mayurapabasara&theme=tokyonight&hide_border=true" height="160"/>
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurapabasara&theme=tokyo-night&hide_border=true"/>
+</p>
+
 <!--
 ## 🏆 Achievements
 <p align="center">
