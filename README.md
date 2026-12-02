@@ -189,14 +189,14 @@ To become a Software Engineer who designs and develops scalable, reliable, and i
 --->
 
 ## 📊 GitHub Stats
-<!-- <p align="center">
+<p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=mayurapabasara&show_icons=true&theme=radical" />
   <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
   <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurapabasara&layout=compact&theme=radical" />
 </p>
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
-</p> -->
+</p> 
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mayurapabasara&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
