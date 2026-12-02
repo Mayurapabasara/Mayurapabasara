@@ -117,16 +117,6 @@ public class MayuraPabasara {
 
 
 ---
-<!--
-### 🌐 Connect With Me
-
-* 📧 Email: **[pabasara2523@gmail.com](mailto:pabasara2523@gmail.com)**
-* 💼 LinkedIn: **[Mayura Pabasara](https://www.linkedin.com/in/mayura-pabasara)**
-* 📝 Medium: **[MayuraPabasara](https://medium.com/@MayuraPabasara)**
-* 💻 GitHub: **[MayuraPabasara](https://github.com/MayuraPabasara)**
-
-> 
--->
 
 ### 🎯 Career Goal
 
@@ -189,24 +179,12 @@ To become a Software Engineer who designs and develops scalable, reliable, and i
 --->
 
 ## 📊 GitHub Stats
-<!-- <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=mayurapabasara&show_icons=true&theme=radical" />
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mayurapabasara&layout=compact&theme=radical" />
-</p>
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
-</p>  -->
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=mayurapabasara&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph" />
   <img src="https://github-stats-extended.vercel.app/api?username=mayurapabasara&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mayurapabasara&theme=tokyonight&hide_border=true" height="160"/>
 </p>
 
-<!-- <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurapabasara&theme=tokyo-night&hide_border=true"/>
-</p> -->
 
 <!--
 ## 🏆 Achievements
