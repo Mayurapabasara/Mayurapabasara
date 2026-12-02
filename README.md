@@ -197,22 +197,22 @@ To become a Software Engineer who designs and develops scalable, reliable, and i
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com?user=mayurapabasara&theme=radical" />
 </p> 
-
+----
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=mayurapabasara&show_icons=true&theme=tokyonight&hide_border=true" height="160"/>
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=mayurapabasara&theme=tokyonight&hide_border=true" height="160"/>
 </p>
 
-<!-- <p align="center">
+<p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=mayurapabasara&theme=tokyo-night&hide_border=true"/>
-</p> -->
+</p>
 
-<!--
+
 ## 🏆 Achievements
 <p align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Mayurapabasara&theme=onedark&margin-w=10" />
 </p> 
-
+<!--
 ## 👀 Profile Views
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=mayurapabasara&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
